@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://hecoder1.github.io/Dev-Toolbox/">
-    <img src="public/favicon.svg" width="64" height="64" alt="Dev Toolbox">
+    <img src="public/pwa-192x192.png" width="64" height="64" alt="Dev Toolbox">
   </a>
 </p>
 
