@@ -1,0 +1,33 @@
+# Dependencies, builds and local tests
+node_modules/
+dist/
+dev-dist/
+coverage/
+playwright-report/
+test-results/
+*.tsbuildinfo
+*.log
+
+# Local credentials and environment overrides
+.env
+.env.*
+!.env.example
+.npmrc
+.netrc
+.aws/
+.ssh/
+*.local
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

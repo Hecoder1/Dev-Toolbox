@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-canvas: 248 249 251;
+    --bg-sidebar: 242 244 247;
+    --bg-surface: 255 255 255;
+    --bg-elevated: 249 250 251;
+    --bg-muted: 241 243 247;
+    --bg-editor: 255 255 255;
+
+    --border-default: 226 230 237;
+    --border-subtle: 236 239 244;
+    --border-strong: 203 210 222;
+
+    --fg-primary: 17 24 39;
+    --fg-secondary: 75 85 99;
+    --fg-muted: 120 130 146;
+
+    --accent-primary: 79 70 229;
+    --accent-hover: 67 56 202;
+    --accent-soft: 238 242 255;
+    --accent-fg: 255 255 255;
+
+    --status-success: 22 163 74;
+    --status-warning: 217 119 6;
+    --status-danger: 220 38 38;
+    --status-info: 37 99 235;
+  }
+
+  .dark {
+    --bg-canvas: 15 17 21;
+    --bg-sidebar: 19 22 27;
+    --bg-surface: 22 25 32;
+    --bg-elevated: 29 33 43;
+    --bg-muted: 26 30 39;
+    --bg-editor: 17 20 26;
+
+    --border-default: 37 42 54;
+    --border-subtle: 30 34 44;
+    --border-strong: 54 61 77;
+
+    --fg-primary: 238 241 246;
+    --fg-secondary: 156 165 180;
+    --fg-muted: 106 115 130;
+
+    --accent-primary: 112 117 240;
+    --accent-hover: 129 134 248;
+    --accent-soft: 35 38 64;
+    --accent-fg: 255 255 255;
+
+    --status-success: 52 211 153;
+    --status-warning: 251 191 36;
+    --status-danger: 248 113 113;
+    --status-info: 96 165 250;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    overflow: hidden;
+  }
+
+  body {
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+}
+
+/* Custom sleek scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--border-strong) / 0.55);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--border-strong) / 0.85);
+}
+
+/* CodeMirror host reset */
+.cm-editor {
+  height: 100%;
+  outline: none !important;
+  font-size: 13px;
+  font-family: theme('fontFamily.mono');
+}
+
+.cm-scroller {
+  overflow: auto;
+  line-height: 1.6;
+}
+
+.cm-gutters {
+  user-select: none;
+}
+
+kbd {
+  font-family: theme('fontFamily.mono');
+}
