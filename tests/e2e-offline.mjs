@@ -3,7 +3,7 @@ import { chromium } from 'playwright-core';
 
 async function run() {
   const server = await preview({ preview: { host: '127.0.0.1', port: 0 } });
-  const BASE_URL = `http://127.0.0.1:${server.httpServer.address().port}`;
+  const BASE_URL = `http://127.0.0.1:${server.httpServer.address().port}${server.config.base.slice(0, -1)}`;
   let browser;
 
   const consoleErrors = [];
@@ -28,7 +28,7 @@ async function run() {
     });
 
     // 1. Load production app and wait for Service Worker activation
-    await page.goto(BASE_URL, { waitUntil: 'networkidle' });
+    await page.goto(`${BASE_URL}/`, { waitUntil: 'networkidle' });
     await page.waitForSelector('text=Everything You Need, Right in Your Browser.');
 
     await page.waitForFunction(() => navigator.serviceWorker?.controller?.state === 'activated');

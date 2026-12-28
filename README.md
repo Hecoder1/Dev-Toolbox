@@ -1,5 +1,9 @@
 # Dev Toolbox · 开发百宝箱
 
+[在线使用](https://hecoder1.github.io/Dev-Toolbox/) · [查看部署记录](https://github.com/Hecoder1/Dev-Toolbox/actions/workflows/pages.yml)
+
+每次推送到 `main` 后，GitHub Actions 会运行代码检查、单元测试和生产构建。全部通过后自动发布 `dist` 到 GitHub Pages，也可在 Actions 中手动运行。部署时通过 `PAGES_BASE_PATH` 设置站点子路径，本地开发默认使用根路径。
+
 一款专为开发者打造的**离线隐私优先（Privacy-First & Offline-First）**浏览器端开发工具平台。所有核心计算 100% 在本地浏览器执行，不依赖后端服务、不上传任何用户输入、不引用外部 CDN。
 
 ## 核心工具模块
